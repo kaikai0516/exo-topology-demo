@@ -1,6 +1,10 @@
 .superpowers/
 .worktrees/
+.tools/
+node_modules/
+.svelte-kit/
 web/node_modules/
+web/.svelte-kit/
 web/build/
-dist/
+/dist/
 *.exe
