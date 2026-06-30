@@ -97,7 +97,7 @@
 </script>
 
 <svelte:head>
-  <title>Model deploy · exo</title>
+  <title>Model deploy | exo</title>
 </svelte:head>
 
 <div class="app-shell">
