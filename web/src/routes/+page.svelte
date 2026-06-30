@@ -3,6 +3,7 @@
 
   import AddNodeModal from "$lib/AddNodeModal.svelte";
   import NodeDrawer from "$lib/NodeDrawer.svelte";
+  import PrimaryNav from "$lib/PrimaryNav.svelte";
   import TopologyGraph from "$lib/TopologyGraph.svelte";
   import { connectTopology } from "$lib/api";
   import { centerAsNode, summarize } from "$lib/topology";
@@ -55,6 +56,8 @@
       <span class="brand-glyph">✣</span>
       <span><strong>exo</strong><small>TOPOLOGY</small></span>
     </a>
+
+    <PrimaryNav />
 
     <div class="header-actions">
       <span class={`connection ${connection}`}>
